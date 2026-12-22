@@ -1,0 +1,360 @@
+
+:root {
+    --pink: #df78a2;
+    --dark-pink: #cc5687;
+    --light-pink: #fff0f6;
+    --background: #fffafd;
+    --border: #f6d8e5;
+    --text: #263e5c;
+    --muted: #68778b;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background: linear-gradient(145deg, #fff0f6, #fffafd);
+    color: var(--text);
+}
+
+.download-page {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 32px 16px;
+}
+
+.download-card {
+    width: 100%;
+    max-width: 520px;
+    background: #ffffff;
+    border: 1px solid var(--border);
+    border-radius: 24px;
+    padding: 36px;
+    text-align: center;
+    box-shadow: 0 16px 50px rgba(204, 86, 135, 0.09);
+}
+
+.app-icon {
+    width: 82px;
+    height: 82px;
+    margin: 0 auto 20px;
+    border-radius: 22px;
+    background: var(--light-pink);
+    color: var(--dark-pink);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 42px;
+    font-weight: 800;
+}
+
+.app-label {
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+    color: var(--dark-pink);
+}
+
+h1 {
+    margin: 14px 0;
+    font-size: 30px;
+}
+
+.description {
+    color: var(--muted);
+    line-height: 1.7;
+    font-size: 15px;
+}
+
+.qr-section {
+    width: 100%;
+    margin: 28px auto;
+    padding: 24px 18px;
+    background: var(--background);
+    border: 1px solid var(--border);
+    border-radius: 18px;
+    text-align: center;
+}
+
+.qr-section h2 {
+    margin: 0 0 12px;
+    font-size: 20px;
+    color: var(--text);
+}
+
+.qr-description {
+    margin: 0 0 20px;
+    color: var(--muted);
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+.qr-container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 260px;
+    min-height: 260px;
+    max-width: 100%;
+    padding: 19px;
+    margin: 20px auto;
+    background: #ffffff;
+    border: 1px solid var(--border);
+    border-radius: 16px;
+}
+
+#gabay-qr-code {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 220px;
+    height: 220px;
+    max-width: 100%;
+}
+
+#gabay-qr-code img,
+#gabay-qr-code canvas {
+    display: block;
+    width: 220px;
+    height: 220px;
+    max-width: 100%;
+}
+
+.qr-label {
+    margin: 12px 0;
+    color: var(--dark-pink);
+    font-size: 13px;
+    font-weight: 700;
+}
+
+.qr-link {
+    display: block;
+    margin: 12px 0 18px;
+    color: var(--dark-pink);
+    font-size: 13px;
+    text-decoration: none;
+    overflow-wrap: anywhere;
+}
+
+.qr-link:hover {
+    text-decoration: underline;
+}
+
+.qr-actions {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.qr-action-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 12px 20px;
+    background: var(--pink);
+    color: #ffffff;
+    border: none;
+    border-radius: 10px;
+    font-family: inherit;
+    font-size: 13px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+.qr-action-button:hover {
+    background: var(--dark-pink);
+}
+
+.qr-action-button:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+.qr-print-button {
+    background: #ffffff;
+    color: var(--dark-pink);
+    border: 1px solid var(--pink);
+}
+
+.qr-print-button:hover {
+    background: var(--light-pink);
+}
+
+.feature-list {
+    margin: 26px 0;
+    display: grid;
+    gap: 12px;
+    text-align: left;
+}
+
+.feature {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 13px 15px;
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    background: var(--background);
+    font-size: 14px;
+}
+
+.feature-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    width: 25px;
+    height: 25px;
+    border-radius: 50%;
+    background: #fce3ed;
+    color: var(--dark-pink);
+    font-weight: 700;
+}
+
+.download-button {
+    display: block;
+    width: 100%;
+    padding: 16px;
+    border-radius: 13px;
+    background: var(--pink);
+    color: #ffffff;
+    font-size: 16px;
+    font-weight: 700;
+    text-decoration: none;
+    transition: background 0.2s;
+}
+
+.download-button:hover {
+    background: var(--dark-pink);
+}
+
+.download-unavailable {
+    padding: 16px;
+    border-radius: 13px;
+    background: var(--light-pink);
+    color: var(--dark-pink);
+    font-weight: 700;
+}
+
+.availability {
+    font-size: 12px;
+    color: var(--muted);
+    margin-top: 12px;
+}
+
+.instructions {
+    margin-top: 28px;
+    padding: 20px;
+    border: 1px solid var(--border);
+    border-radius: 15px;
+    background: var(--background);
+    text-align: left;
+}
+
+.instructions h2 {
+    margin: 0 0 14px;
+    font-size: 17px;
+}
+
+.instructions ol {
+    margin: 0;
+    padding-left: 20px;
+    color: var(--muted);
+    line-height: 1.9;
+    font-size: 13px;
+}
+
+.android-note {
+    margin: 24px 0;
+    font-size: 12px;
+    color: var(--muted);
+    line-height: 1.6;
+}
+
+footer {
+    border-top: 1px solid var(--border);
+    padding-top: 20px;
+    font-size: 12px;
+    font-weight: 700;
+    color: var(--dark-pink);
+}
+
+footer span {
+    display: block;
+    margin-top: 7px;
+    color: var(--muted);
+    font-weight: 400;
+}
+
+@media (max-width: 480px) {
+    .download-page {
+        padding: 20px 12px;
+    }
+
+    .download-card {
+        padding: 26px 20px;
+        border-radius: 18px;
+    }
+
+    h1 {
+        font-size: 25px;
+    }
+
+    .qr-section {
+        padding: 20px 12px;
+    }
+
+    .qr-section h2 {
+        font-size: 18px;
+    }
+
+    .qr-container {
+        width: 250px;
+        min-height: 250px;
+        padding: 14px;
+    }
+
+    .qr-action-button {
+        padding: 11px 16px;
+        font-size: 12px;
+    }
+}
+
+@media print {
+    body {
+        background: #ffffff;
+    }
+
+    .download-page {
+        min-height: auto;
+        padding: 0;
+    }
+
+    .download-card {
+        max-width: 100%;
+        border: none;
+        box-shadow: none;
+    }
+
+    .feature-list,
+    .download-button,
+    .download-unavailable,
+    .availability,
+    .instructions,
+    .android-note,
+    .qr-actions {
+        display: none !important;
+    }
+
+    .qr-section {
+        break-inside: avoid;
+    }
+}

@@ -1,0 +1,472 @@
+
+/* =========================================
+   GABAY - DOCTOR CONSULTATIONS PAGE
+========================================= */
+
+.consultations-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    margin-bottom: 25px;
+}
+
+.consultations-heading h1 {
+    margin: 0;
+    color: #405568;
+    font-size: 27px;
+    font-weight: 800;
+}
+
+.consultations-heading p:not(.doctor-eyebrow) {
+    margin-top: 11px;
+    color: #718291;
+    font-size: 13px;
+}
+
+.consultation-primary-button,
+.consultation-secondary-button,
+.consultation-save-button,
+.consultation-cancel-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 10px 16px;
+    border: 1px solid transparent;
+    border-radius: 9px;
+    font-size: 12px;
+    font-weight: 800;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+.consultation-primary-button,
+.consultation-save-button {
+    background: #b87590;
+    color: white;
+}
+
+.consultation-primary-button:hover,
+.consultation-save-button:hover {
+    background: #a45f7b;
+    color: white;
+}
+
+.consultation-secondary-button,
+.consultation-cancel-button {
+    border-color: #e7d7df;
+    background: white;
+    color: #79566a;
+}
+
+.consultation-summary-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 16px;
+    margin-bottom: 25px;
+}
+
+.consultation-summary-card {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    min-width: 0;
+    padding: 20px;
+    border: 1px solid #e8edf0;
+    border-radius: 12px;
+    background: white;
+    box-shadow: 0 3px 12px rgba(48,68,82,.04);
+}
+
+.consultation-summary-icon {
+    width: 43px;
+    height: 43px;
+    flex: 0 0 43px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 12px;
+    background: #f7e9ef;
+    color: #b87590;
+    font-size: 19px;
+}
+
+.consultation-summary-card span {
+    display: block;
+    color: #8a98a2;
+    font-size: 9px;
+    font-weight: 900;
+    letter-spacing: .5px;
+}
+
+.consultation-summary-card strong {
+    display: block;
+    margin-top: 5px;
+    color: #405568;
+    font-size: 23px;
+    font-weight: 900;
+}
+
+.consultation-summary-card small {
+    display: block;
+    margin-top: 4px;
+    color: #9aa5ad;
+    font-size: 10px;
+}
+
+.consultation-alert {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 18px;
+    padding: 14px 17px;
+    border: 1px solid #d5eadb;
+    border-radius: 10px;
+    background: #edf8f1;
+    color: #33734d;
+    font-size: 12px;
+}
+
+.consultation-alert.error {
+    border-color: #f0cdd9;
+    background: #fff0f4;
+    color: #984f68;
+}
+
+.consultation-alert-icon {
+    font-size: 18px;
+    font-weight: 900;
+}
+
+.consultation-form-card,
+.consultation-history-card {
+    width: 100%;
+    margin-bottom: 24px;
+    overflow: hidden;
+    border: 1px solid #e8edf0;
+    border-radius: 13px;
+    background: white;
+    box-shadow: 0 3px 12px rgba(48,68,82,.04);
+}
+
+.consultation-card-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    padding: 22px 23px;
+    border-bottom: 1px solid #edf0f2;
+}
+
+.consultation-label {
+    margin: 0 0 7px;
+    color: #b87590;
+    font-size: 9px;
+    font-weight: 900;
+    letter-spacing: 1px;
+}
+
+.consultation-card-heading h2 {
+    margin: 0;
+    color: #405568;
+    font-size: 19px;
+    font-weight: 800;
+}
+
+.consultation-card-heading p:not(.consultation-label) {
+    margin: 8px 0 0;
+    color: #87949e;
+    font-size: 12px;
+}
+
+.consultation-form {
+    padding: 23px;
+}
+
+.consultation-form-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 19px;
+}
+
+.consultation-field {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    min-width: 0;
+}
+
+.consultation-field-full {
+    grid-column: 1 / -1;
+}
+
+.consultation-field label {
+    color: #536a7c;
+    font-size: 11px;
+    font-weight: 800;
+}
+
+.consultation-field input,
+.consultation-field select,
+.consultation-field textarea {
+    width: 100%;
+    min-height: 43px;
+    padding: 11px 13px;
+    border: 1px solid #e0e7eb;
+    border-radius: 8px;
+    outline: none;
+    background: white;
+    color: #405568;
+    font-family: inherit;
+    font-size: 12px;
+}
+
+.consultation-field textarea {
+    min-height: 100px;
+    resize: vertical;
+}
+
+.consultation-field input:focus,
+.consultation-field select:focus,
+.consultation-field textarea:focus {
+    border-color: #b87590;
+    box-shadow: 0 0 0 3px rgba(184,117,144,.10);
+}
+
+.consultation-field-help {
+    color: #9aa5ad;
+    font-size: 10px;
+}
+
+.consultation-error {
+    color: #c15d72;
+    font-size: 10px;
+}
+
+.consultation-patient-search {
+    position: relative;
+}
+
+.consultation-patient-search input {
+    width: 100%;
+}
+
+.consultation-form-actions {
+    display: flex;
+    justify-content: flex-end;
+    gap: 10px;
+    margin-top: 23px;
+    padding-top: 18px;
+    border-top: 1px solid #edf0f2;
+}
+
+.consultation-history-search {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    min-width: 220px;
+    padding: 0 12px;
+    border: 1px solid #e0e7eb;
+    border-radius: 8px;
+    background: white;
+    color: #91a0aa;
+}
+
+.consultation-history-search input {
+    width: 100%;
+    height: 39px;
+    border: none;
+    outline: none;
+    background: transparent;
+    color: #405568;
+    font-size: 11px;
+}
+
+.consultation-table-scroll {
+    width: 100%;
+    overflow-x: auto;
+}
+
+.consultation-table {
+    width: 100%;
+    min-width: 850px;
+    border-collapse: collapse;
+    text-align: left;
+}
+
+.consultation-table th {
+    padding: 14px 15px;
+    background: #faf5f7;
+    color: #76566a;
+    font-size: 11px;
+    font-weight: 800;
+    white-space: nowrap;
+}
+
+.consultation-table td {
+    padding: 15px;
+    border-bottom: 1px solid #edf0f2;
+    color: #566b7c;
+    font-size: 12px;
+    line-height: 1.5;
+    vertical-align: middle;
+}
+
+.consultation-table tbody tr:last-child td {
+    border-bottom: none;
+}
+
+.consultation-table tbody tr:hover {
+    background: #fffafd;
+}
+
+.consultation-patient {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    min-width: 170px;
+    color: #405568;
+    font-weight: 800;
+}
+
+.consultation-avatar {
+    width: 36px;
+    height: 36px;
+    flex: 0 0 36px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 10px;
+    background: #eaf1f6;
+    color: #62839c;
+    font-size: 11px;
+    font-weight: 900;
+}
+
+.consultation-id {
+    color: #71899a;
+    font-size: 10px;
+    white-space: nowrap;
+}
+
+.consultation-date {
+    display: block;
+    color: #405568;
+    font-weight: 800;
+    white-space: nowrap;
+}
+
+.consultation-time,
+.consultation-type {
+    display: block;
+    margin-top: 4px;
+    color: #87949e;
+    font-size: 10px;
+}
+
+.consultation-assessment {
+    max-width: 280px;
+    margin: 0;
+    color: #627687;
+    overflow-wrap: anywhere;
+}
+
+.consultation-view-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 8px 12px;
+    border: 1px solid #dce6ed;
+    border-radius: 7px;
+    background: #f3f7fa;
+    color: #58778e;
+    font-size: 10px;
+    font-weight: 800;
+    text-decoration: none;
+    white-space: nowrap;
+}
+
+.consultation-view-button:hover {
+    background: #eaf1f6;
+    text-decoration: none;
+}
+
+.consultation-empty {
+    padding: 45px 20px;
+    text-align: center;
+    color: #82929e;
+}
+
+.consultation-empty-icon {
+    margin-bottom: 12px;
+    color: #a6bac8;
+    font-size: 35px;
+}
+
+.consultation-no-results {
+    padding: 20px;
+    color: #87949e;
+    text-align: center;
+    font-size: 12px;
+}
+
+.consultation-form-badge {
+    display: inline-flex;
+    align-items: center;
+    padding: 7px 11px;
+    border-radius: 20px;
+    background: #f7e9ef;
+    color: #a45f7b;
+    font-size: 10px;
+    font-weight: 800;
+}
+
+@media (max-width: 1050px) {
+    .consultation-summary-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 760px) {
+    .consultations-heading {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .consultation-card-heading {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .consultation-history-search {
+        width: 100%;
+    }
+
+    .consultation-form {
+        padding: 17px;
+    }
+}
+
+@media (max-width: 550px) {
+    .consultation-summary-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .consultation-form-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .consultation-field-full {
+        grid-column: auto;
+    }
+
+    .consultation-form-actions {
+        flex-direction: column;
+    }
+
+    .consultation-form-actions a,
+    .consultation-form-actions button {
+        width: 100%;
+    }
+}

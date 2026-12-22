@@ -1,0 +1,1136 @@
+
+.newborn-layout {
+    flex: 1;
+    min-width: 0;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    background: #fffafd;
+}
+
+.newborn-topbar-wrap {
+    flex-shrink: 0;
+}
+
+.newborn-page {
+    flex: 1;
+    width: 100%;
+    min-width: 0;
+    box-sizing: border-box;
+    padding: 28px 30px 40px;
+    background: #fffafd;
+}
+
+.newborn-page-heading {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 20px;
+    margin-bottom: 24px;
+}
+
+.newborn-eyebrow {
+    display: block;
+    margin-bottom: 9px;
+    color: #b36385;
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 1.2px;
+    text-transform: uppercase;
+}
+
+.newborn-page-description {
+    margin: 0;
+    color: #758097;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+.newborn-add-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 9px;
+    min-height: 44px;
+    padding: 0 19px;
+    box-sizing: border-box;
+    border: 1px solid #d9749e;
+    border-radius: 10px;
+    background: #db76a0;
+    color: #fff;
+    font-size: 13px;
+    font-weight: 750;
+    text-decoration: none;
+    white-space: nowrap;
+    transition: background .2s ease, transform .2s ease;
+}
+
+.newborn-add-btn:hover {
+    background: #c85f8b;
+    transform: translateY(-1px);
+}
+
+.newborn-add-btn svg {
+    width: 17px;
+    height: 17px;
+    flex-shrink: 0;
+}
+
+.newborn-alert {
+    margin-bottom: 20px;
+    padding: 14px 18px;
+    border-radius: 11px;
+    font-size: 13px;
+}
+
+.newborn-alert-success {
+    background: #edf8f1;
+    border: 1px solid #cfe7d6;
+    color: #35794e;
+}
+
+.newborn-summary-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 16px;
+    margin-bottom: 28px;
+}
+
+.newborn-summary-card {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    min-width: 0;
+    min-height: 155px;
+    box-sizing: border-box;
+    padding: 21px 22px;
+    background: #fff;
+    border: 1px solid #eadfe7;
+    border-radius: 15px;
+    box-shadow: 0 4px 16px rgba(87, 54, 71, .035);
+}
+
+.newborn-summary-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+}
+
+.newborn-summary-label {
+    color: #67758c;
+    font-size: 13px;
+    font-weight: 650;
+    line-height: 1.4;
+}
+
+.newborn-summary-icon {
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    width: 42px;
+    height: 42px;
+    flex-shrink: 0;
+    border-radius: 12px;
+}
+
+.newborn-summary-icon svg {
+    display: block;
+    width: 21px;
+    height: 21px;
+}
+
+.newborn-icon-blue {
+    background: #eaf2fc;
+    color: #5783bc;
+}
+
+.newborn-icon-amber {
+    background: #fff3e2;
+    color: #c48a37;
+}
+
+.newborn-icon-green {
+    background: #e9f6ee;
+    color: #43936b;
+}
+
+.newborn-icon-gray {
+    background: #eef2f5;
+    color: #8494a5;
+}
+
+.newborn-summary-number {
+    display: block;
+    margin-top: 13px;
+    color: #253b58;
+    font-size: 29px;
+    font-weight: 800;
+    line-height: 1.1;
+}
+
+.newborn-summary-note {
+    display: block;
+    margin-top: 6px;
+    color: #8290a4;
+    font-size: 12px;
+    line-height: 1.5;
+}
+
+.newborn-records-card {
+    width: 100%;
+    min-width: 0;
+    box-sizing: border-box;
+    overflow: hidden;
+    background: #fff;
+    border: 1px solid #eee0e8;
+    border-radius: 16px;
+    box-shadow: 0 4px 18px rgba(80, 50, 66, .035);
+}
+
+.newborn-records-heading {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    padding: 23px 24px 14px;
+}
+
+.newborn-records-heading h2 {
+    margin: 0 0 7px;
+    color: #253954;
+    font-size: 18px;
+    font-weight: 750;
+}
+
+.newborn-records-heading p {
+    margin: 0;
+    color: #7e8a9e;
+    font-size: 13px;
+    line-height: 1.5;
+}
+
+.newborn-record-count {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 8px 12px;
+    border-radius: 9px;
+    background: #f7eaf0;
+    color: #a75b7d;
+    font-size: 12px;
+    font-weight: 700;
+    white-space: nowrap;
+}
+
+.newborn-search-form {
+    display: flex;
+    align-items: stretch;
+    flex-wrap: wrap;
+    gap: 10px;
+    padding: 8px 24px 23px;
+}
+
+.newborn-search-input {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    flex: 1 1 280px;
+    max-width: 470px;
+    min-width: 0;
+    height: 45px;
+    padding: 0 13px;
+    box-sizing: border-box;
+    background: #fff;
+    border: 1px solid #e6dce4;
+    border-radius: 10px;
+    transition: border-color .2s ease, box-shadow .2s ease;
+}
+
+.newborn-search-input:focus-within {
+    border-color: #d78cab;
+    box-shadow: 0 0 0 3px rgba(231, 165, 193, .18);
+}
+
+.newborn-search-input svg {
+    display: block;
+    width: 17px;
+    height: 17px;
+    flex-shrink: 0;
+    color: #9ba7b7;
+}
+
+.newborn-search-input input {
+    display: block;
+    flex: 1;
+    width: 100%;
+    min-width: 0;
+    height: 100%;
+    padding: 0;
+    border: 0;
+    outline: 0;
+    box-shadow: none;
+    background: transparent;
+    color: #35435a;
+    font: inherit;
+    font-size: 13px;
+}
+
+.newborn-search-input input:focus {
+    border: 0;
+    outline: 0;
+    box-shadow: none;
+}
+
+.newborn-search-input input::placeholder {
+    color: #9aa4b5;
+}
+
+.newborn-search-btn,
+.newborn-clear-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 45px;
+    padding: 0 19px;
+    box-sizing: border-box;
+    border-radius: 10px;
+    font: inherit;
+    font-size: 13px;
+    font-weight: 700;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+.newborn-search-btn {
+    border: 1px solid #d9749e;
+    background: #db76a0;
+    color: #fff;
+}
+
+.newborn-search-btn:hover {
+    background: #c85f8b;
+}
+
+.newborn-clear-btn {
+    border: 1px solid #e8d7e0;
+    background: #fff;
+    color: #93657b;
+}
+
+.newborn-clear-btn:hover {
+    background: #fff5f9;
+}
+
+.newborn-table-wrapper {
+    width: 100%;
+    overflow-x: auto;
+}
+
+.newborn-table {
+    width: 100%;
+    min-width: 900px;
+    border-collapse: collapse;
+    table-layout: fixed;
+    background: #fff;
+}
+
+.newborn-col-name {
+    width: 21%;
+}
+
+.newborn-col-mother {
+    width: 18%;
+}
+
+.newborn-col-patient {
+    width: 21%;
+}
+
+.newborn-col-date {
+    width: 13%;
+}
+
+.newborn-col-sex {
+    width: 8%;
+}
+
+.newborn-col-status {
+    width: 12%;
+}
+
+.newborn-col-action {
+    width: 7%;
+}
+
+.newborn-table thead {
+    background: #fff4f8;
+}
+
+.newborn-table th {
+    padding: 15px 16px;
+    border-top: 1px solid #f0e3e9;
+    border-bottom: 1px solid #f0e3e9;
+    color: #8b5771;
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: .45px;
+    text-transform: uppercase;
+    text-align: left;
+    line-height: 1.4;
+    vertical-align: middle;
+}
+
+.newborn-table td {
+    padding: 17px 16px;
+    border-bottom: 1px solid #f0e8ed;
+    color: #42516a;
+    font-size: 13px;
+    line-height: 1.5;
+    text-align: left;
+    vertical-align: middle;
+    overflow-wrap: anywhere;
+}
+
+.newborn-table tbody tr:last-child td {
+    border-bottom: 0;
+}
+
+.newborn-table tbody tr:hover {
+    background: #fffbfd;
+}
+
+.newborn-person-cell {
+    display: flex;
+    align-items: center;
+    gap: 11px;
+    min-width: 0;
+}
+
+.newborn-avatar {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 41px;
+    height: 41px;
+    flex-shrink: 0;
+    border-radius: 11px;
+    background: #fceaf2;
+    color: #bd7394;
+}
+
+.newborn-avatar svg {
+    display: block;
+    width: 21px;
+    height: 21px;
+}
+
+.newborn-person-info {
+    display: flex;
+    flex-direction: column;
+    gap: 3px;
+    min-width: 0;
+}
+
+.newborn-person-info strong {
+    color: #2c3e58;
+    font-size: 13px;
+    font-weight: 750;
+    overflow-wrap: anywhere;
+}
+
+.newborn-person-info span {
+    color: #8794a6;
+    font-size: 11px;
+}
+
+.newborn-patient-id {
+    font-size: 12px;
+    color: #536b8d;
+    overflow-wrap: anywhere;
+}
+
+.newborn-status {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 7px 11px;
+    border-radius: 999px;
+    font-size: 11px;
+    font-weight: 700;
+    white-space: nowrap;
+}
+
+.newborn-status.pending {
+    background: #fff3e2;
+    color: #a5752b;
+}
+
+.newborn-status.in-progress {
+    background: #eaf1fa;
+    color: #4d729e;
+}
+
+.newborn-status.completed {
+    background: #e9f6ee;
+    color: #3d875d;
+}
+
+.newborn-edit-link {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 5px;
+    min-height: 34px;
+    padding: 0 10px;
+    border: 1px solid #e5dbe4;
+    border-radius: 8px;
+    background: #fff;
+    color: #536887;
+    font-size: 12px;
+    font-weight: 650;
+    text-decoration: none;
+    white-space: nowrap;
+}
+
+.newborn-edit-link:hover {
+    border-color: #e4b1c5;
+    background: #fff4f8;
+    color: #a75b7d;
+}
+
+.newborn-edit-link svg {
+    width: 13px;
+    height: 13px;
+}
+
+.newborn-empty-state {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 44px 20px;
+    text-align: center;
+}
+
+.newborn-empty-icon {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 56px;
+    height: 56px;
+    margin-bottom: 14px;
+    border-radius: 16px;
+    background: #fceaf2;
+    color: #c77c9d;
+}
+
+.newborn-empty-icon svg {
+    width: 28px;
+    height: 28px;
+}
+
+.newborn-empty-state h3 {
+    margin: 0 0 7px;
+    color: #35445c;
+    font-size: 15px;
+}
+
+.newborn-empty-state p {
+    margin: 0;
+    color: #8591a1;
+    font-size: 13px;
+}
+
+@media (max-width: 1200px) {
+    .newborn-summary-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 768px) {
+    .newborn-page {
+        padding: 20px 16px 30px;
+    }
+
+    .newborn-page-heading {
+        align-items: flex-start;
+    }
+
+    .newborn-records-heading {
+        padding: 20px 16px 12px;
+    }
+
+    .newborn-search-form {
+        padding: 8px 16px 20px;
+    }
+
+    .newborn-table {
+        min-width: 850px;
+    }
+}
+
+@media (max-width: 520px) {
+    .newborn-summary-grid {
+        grid-template-columns: 1fr;
+        gap: 12px;
+    }
+
+    .newborn-summary-card {
+        min-height: 135px;
+    }
+
+    .newborn-page-heading {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .newborn-add-btn {
+        align-self: flex-start;
+    }
+
+    .newborn-records-heading {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .newborn-search-form {
+        flex-direction: column;
+    }
+
+    .newborn-search-input {
+        flex: none;
+        width: 100%;
+        max-width: none;
+    }
+
+    .newborn-search-btn,
+    .newborn-clear-btn {
+        width: 100%;
+    }
+}
+
+
+/* Fix Newborn Management topbar spacing */
+.newborn-layout .topbar {
+    width: 100%;
+    min-width: 0;
+    box-sizing: border-box;
+    gap: 24px;
+    padding-right: 12px;
+}
+
+.newborn-layout .topbar-heading {
+    flex: 1 1 auto;
+    min-width: 0;
+}
+
+.newborn-layout .topbar-actions {
+    flex: 0 1 auto;
+    min-width: 0;
+    gap: 12px;
+}
+
+.newborn-layout .user-chip {
+    flex-shrink: 1;
+    min-width: 0;
+}
+
+.newborn-layout .user-meta {
+    min-width: 0;
+    overflow-wrap: anywhere;
+}
+
+@media (max-width: 768px) {
+    .newborn-layout .topbar {
+        flex-wrap: wrap;
+        gap: 12px;
+    }
+
+    .newborn-layout .topbar-actions {
+        flex-wrap: wrap;
+        max-width: 100%;
+    }
+}
+
+/* ==========================================
+   ADD / EDIT NEWBORN FORM
+========================================== */
+
+.newborn-form-layout {
+    width: 100%;
+    min-width: 0;
+}
+
+.newborn-form-layout .newborn-page {
+    width: 100%;
+    min-width: 0;
+    padding: 32px 36px 45px;
+    box-sizing: border-box;
+}
+
+.newborn-form-layout .newborn-page-heading {
+    width: 100%;
+    margin-bottom: 28px;
+}
+
+.newborn-form-layout .newborn-page-heading h1 {
+    margin: 0 0 10px;
+    color: #253954;
+    font-size: 25px;
+    font-weight: 800;
+}
+
+.newborn-form-card {
+    width: 100%;
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 28px 30px;
+    box-sizing: border-box;
+    background: #ffffff;
+    border: 1px solid #eee0e8;
+    border-radius: 16px;
+    box-shadow: 0 4px 18px rgba(80, 50, 66, 0.045);
+}
+
+.newborn-form-card .newborn-records-heading {
+    padding: 0 0 24px;
+    margin-bottom: 24px;
+    border-bottom: 1px solid #f0e5eb;
+}
+
+.newborn-form-card .newborn-records-heading h2 {
+    margin: 0 0 7px;
+    color: #253954;
+    font-size: 19px;
+    font-weight: 750;
+}
+
+.newborn-form-card .newborn-records-heading p {
+    margin: 0;
+    color: #8290a4;
+    font-size: 13px;
+}
+
+/* FORM GRID */
+
+.newborn-form-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 22px 26px;
+    width: 100%;
+}
+
+.newborn-form-field {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 9px;
+    min-width: 0;
+}
+
+.newborn-form-wide {
+    grid-column: 1 / -1;
+}
+
+/* LABELS */
+
+.newborn-form-field label {
+    display: block;
+    margin: 0;
+    color: #34445d;
+    font-size: 13px;
+    font-weight: 700;
+}
+
+.newborn-form-field label span {
+    color: #dc6797;
+}
+
+/* INPUTS */
+
+.newborn-form-field input,
+.newborn-form-field select,
+.newborn-form-field textarea {
+    display: block;
+    width: 100%;
+    max-width: none;
+    min-width: 0;
+    min-height: 46px;
+    padding: 11px 14px;
+    box-sizing: border-box;
+    border: 1px solid #e6dce4;
+    border-radius: 10px;
+    background: #fff;
+    color: #34445d;
+    font-family: inherit;
+    font-size: 13px;
+    outline: none;
+    transition: border-color .2s ease, box-shadow .2s ease;
+}
+
+.newborn-form-field input:focus,
+.newborn-form-field select:focus,
+.newborn-form-field textarea:focus {
+    border-color: #d9749e;
+    box-shadow: 0 0 0 3px rgba(217, 116, 158, 0.13);
+}
+
+.newborn-form-field textarea {
+    min-height: 120px;
+    resize: vertical;
+    line-height: 1.6;
+}
+
+.newborn-form-field input::placeholder,
+.newborn-form-field textarea::placeholder {
+    color: #9aa3b2;
+}
+
+/* REGISTERED MOTHER INFORMATION */
+
+.newborn-mother-info {
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+    padding: 17px 19px;
+    box-sizing: border-box;
+    background: #fff5f8;
+    border: 1px solid #f3dce6;
+    border-radius: 11px;
+}
+
+.newborn-mother-info span {
+    color: #8290a4;
+    font-size: 12px;
+}
+
+.newborn-mother-info strong {
+    color: #34445d;
+    font-size: 14px;
+    font-weight: 750;
+}
+
+/* VALIDATION ERRORS */
+
+.newborn-form-error {
+    display: block;
+    color: #d34f6e;
+    font-size: 12px;
+    line-height: 1.5;
+}
+
+/* FORM BUTTONS */
+
+.newborn-form-actions {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 28px;
+    padding-top: 22px;
+    border-top: 1px solid #f0e5eb;
+}
+
+.newborn-form-actions .btn-secondary,
+.newborn-form-actions .btn-primary {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 44px;
+    padding: 0 22px;
+    box-sizing: border-box;
+    border-radius: 10px;
+    font-family: inherit;
+    font-size: 13px;
+    font-weight: 700;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+.newborn-form-actions .btn-secondary {
+    color: #d35e8c;
+    background: #fff;
+    border: 1px solid #e6a0ba;
+}
+
+.newborn-form-actions .btn-secondary:hover {
+    background: #fff4f8;
+}
+
+.newborn-form-actions .btn-primary {
+    color: #fff;
+    background: #d9749e;
+    border: 1px solid #d9749e;
+}
+
+.newborn-form-actions .btn-primary:hover {
+    background: #c65f8a;
+}
+
+.newborn-form-actions .btn-primary:disabled {
+    opacity: 0.55;
+    cursor: not-allowed;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 900px) {
+    .newborn-form-layout .newborn-page {
+        padding: 25px 22px 35px;
+    }
+
+    .newborn-form-card {
+        padding: 23px;
+    }
+}
+
+@media (max-width: 600px) {
+    .newborn-form-grid {
+        grid-template-columns: 1fr;
+        gap: 19px;
+    }
+
+    .newborn-form-wide {
+        grid-column: auto;
+    }
+
+    .newborn-form-layout .newborn-page {
+        padding: 20px 14px 30px;
+    }
+
+    .newborn-form-card {
+        padding: 19px 16px;
+    }
+
+    .newborn-form-layout .newborn-page-heading {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .newborn-form-actions {
+        justify-content: stretch;
+    }
+
+    .newborn-form-actions a,
+    .newborn-form-actions button {
+        flex: 1;
+    }
+}
+
+/* ==========================================
+   FULL-WIDTH ADD / EDIT NEWBORN PAGES
+========================================== */
+
+.newborn-layout {
+    flex: 1 1 auto !important;
+    width: auto !important;
+    max-width: none !important;
+    min-width: 0 !important;
+}
+
+.newborn-layout .newborn-page {
+    display: flex;
+    flex-direction: column;
+    flex: 1 1 auto;
+    width: 100% !important;
+    max-width: none !important;
+    min-width: 0;
+    padding: 30px 28px 40px !important;
+    box-sizing: border-box;
+}
+
+.newborn-layout .newborn-page-heading {
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.newborn-layout .newborn-form-card {
+    display: block;
+    width: 100% !important;
+    max-width: none !important;
+    margin: 0 !important;
+    padding: 28px 30px !important;
+    box-sizing: border-box;
+    background: #fff;
+    border: 1px solid #eee0e8;
+    border-radius: 16px;
+    box-shadow: 0 4px 18px rgba(80, 50, 66, 0.04);
+}
+
+.newborn-layout .newborn-form-grid {
+    display: grid;
+    width: 100%;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 22px 28px;
+}
+
+.newborn-layout .newborn-form-field {
+    width: 100%;
+    min-width: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 9px;
+}
+
+.newborn-layout .newborn-form-wide {
+    grid-column: 1 / -1;
+}
+
+.newborn-layout .newborn-form-field input,
+.newborn-layout .newborn-form-field select,
+.newborn-layout .newborn-form-field textarea {
+    width: 100%;
+    max-width: none;
+    box-sizing: border-box;
+}
+
+.newborn-layout .newborn-form-field textarea {
+    min-height: 120px;
+}
+
+.newborn-layout .newborn-form-actions {
+    display: flex;
+    justify-content: flex-end;
+    gap: 12px;
+    width: 100%;
+    margin-top: 25px;
+}
+
+@media (max-width: 700px) {
+    .newborn-layout .newborn-page {
+        padding: 20px 14px 30px !important;
+    }
+
+    .newborn-layout .newborn-form-card {
+        padding: 20px 16px !important;
+    }
+
+    .newborn-layout .newborn-form-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .newborn-layout .newborn-form-wide {
+        grid-column: auto;
+    }
+}
+
+/* =========================================
+   NEWBORN TOPBAR SPACING FIX
+   Applies to Newborn Records and Add/Edit
+========================================= */
+/* =========================================
+   NEWBORN TOPBAR SPACING FIX
+   Applies to Newborn Records and Add/Edit
+========================================= */
+
+.newborn-layout .newborn-topbar-wrap {
+    width: 100%;
+    box-sizing: border-box;
+    flex-shrink: 0;
+}
+
+.newborn-layout .topbar {
+    width: 100%;
+    min-height: 76px;
+    padding: 10px 26px;
+    margin-bottom: 0;
+    box-sizing: border-box;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 24px;
+}
+
+.newborn-layout .topbar-heading {
+    flex: 1 1 auto;
+    min-width: 0;
+}
+
+.newborn-layout .topbar-heading h1 {
+    margin: 0;
+    line-height: 1.3;
+}
+
+.newborn-layout .topbar-actions {
+    flex: 0 1 auto;
+    min-width: 0;
+    flex-shrink: 0;
+    align-items: center;
+}
+
+@media (max-width: 768px) {
+    .newborn-layout .topbar {
+        padding: 14px 16px;
+        flex-wrap: wrap;
+        gap: 12px;
+    }
+
+    .newborn-layout .topbar-actions {
+        width: 100%;
+        flex-wrap: wrap;
+    }
+
+    .newborn-layout .search-box {
+        max-width: 100%;
+    }
+}
+/* ADD/EDIT NEWBORN TOPBAR FIX */
+.newborn-form-layout .newborn-topbar-wrap {
+    display: block;
+    width: 100%;
+    min-width: 0;
+    padding: 12px 28px;
+    box-sizing: border-box;
+}
+
+.newborn-form-layout .newborn-topbar-wrap .topbar {
+    display: flex;
+    width: 100%;
+    min-height: 64px;
+    margin: 0;
+    padding: 8px 0;
+    box-sizing: border-box;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.newborn-form-layout .newborn-topbar-wrap .topbar-heading {
+    flex: 1 1 auto;
+    min-width: 0;
+}
+
+.newborn-form-layout .newborn-topbar-wrap .topbar-actions {
+    display: flex;
+    flex: 0 1 auto;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 14px;
+    min-width: 0;
+}
+
+.newborn-form-layout .newborn-topbar-wrap .user-chip {
+    flex-shrink: 0;
+}
+
+@media (max-width: 768px) {
+    .newborn-form-layout .newborn-topbar-wrap {
+        padding: 12px 16px;
+    }
+
+    .newborn-form-layout .newborn-topbar-wrap .topbar {
+        flex-wrap: wrap;
+        gap: 12px;
+    }
+
+    .newborn-form-layout .newborn-topbar-wrap .topbar-actions {
+        width: 100%;
+        flex-wrap: wrap;
+        justify-content: flex-start;
+    }
+}
